@@ -38,7 +38,7 @@ Caso não tenhas entendido nada até aqui sobre esse aviso, considere apenas seg
 
 #### [CookMaster (BACKEND)](https://github.com/becauro/sd-011-cookmaster/tree/michel-pereira-cookmaster)
 
-   * API para gerenciamento de Palestrantes.
+   * API para gerenciamento de Receitas.
    * Tecnologias: MongoDB, Node.js, Express e JWT.
    * Arquitetura: MSC
 
