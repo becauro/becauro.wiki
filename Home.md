@@ -24,36 +24,36 @@ Caso não tenhas entendido nada até aqui sobre esse aviso, considere apenas seg
 
 ## Projetos
 
-### Normais
+ ### Normais
 
-#### [Store Manager (BACKEND)](https://github.com/becauro/store_manager)
+   #### [Store Manager (BACKEND)](https://github.com/becauro/store_manager)
 
    * API para gerenciamento de Produtos e Vendas.
    * Tecnologias: MongoDB, Node.js, Express.
    * Arquitetura: MSC 
 
 
-### sd-011
+ ### sd-011
 
 
-#### [CookMaster (BACKEND)](https://github.com/becauro/sd-011-cookmaster/tree/michel-pereira-cookmaster)
+  #### [CookMaster (BACKEND)](https://github.com/becauro/sd-011-cookmaster/tree/michel-pereira-cookmaster)
 
-Observação: Esse projeto não tem a ver com o projeto **Recipes App (FrontEnd)**, listado abaixo.
+  **Observação**: Esse projeto não tem a ver com o projeto **Recipes App (FrontEnd)**, listado abaixo.
 
-   * API para gerenciamento de Receitas.
-   * Tecnologias: MongoDB, Node.js, Express e JWT.
-   * Arquitetura: MSC
+    * API para gerenciamento de Receitas.
+    * Tecnologias: MongoDB, Node.js, Express e JWT.
+    * Arquitetura: MSC
 
-#### [Talker Manager (BACKEND)](https://github.com/becauro/sd-011-project-talker-manager/tree/michel-pereira-talker-manager)
+ #### [Talker Manager (BACKEND)](https://github.com/becauro/sd-011-project-talker-manager/tree/michel-pereira-talker-manager)
 
    * API para gerenciamento de Palestrantes.
    * Tecnologias: MongoDB, Node.js e Express.
    * Arquitetura: MSC
 
-#### [Recipes App (FRONTEND) - Feito em Equipe](https://github.com/becauro/sd-011-project-recipes-app/tree/main-group-9)
+ #### [Recipes App (FRONTEND) - Feito em Equipe](https://github.com/becauro/sd-011-project-recipes-app/tree/main-group-9)
 
-  * Plataforma Web de Receitas
-  * Tecnologias: React, Redux e CSS
+   * Plataforma Web de Receitas
+   * Tecnologias: React, Redux e CSS
 
 
 
