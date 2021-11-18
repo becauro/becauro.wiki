@@ -42,13 +42,13 @@ Caso não tenhas entendido nada até aqui sobre esse aviso, considere apenas seg
    * Tecnologias: MongoDB, Node.js, Express e JWT.
    * Arquitetura: MSC
 
-#### [Talker Manager (BACKEND)](https://github.com/becauro/sd-011-project-talker-manager)
+#### [Talker Manager (BACKEND)](https://github.com/becauro/sd-011-project-talker-manager/tree/michel-pereira-talker-manager)
 
    * API para gerenciamento de Palestrantes.
    * Tecnologias: MongoDB, Node.js e Express.
    * Arquitetura: MSC
 
-#### [Recipes App (FRONTEND) - Feito em Equipe](https://github.com/becauro/sd-011-project-recipes-app/tree/main-group-9#boas-vindas-ao-reposit%C3%B3rio-do-projeto-de-receitas)
+#### [Recipes App (FRONTEND) - Feito em Equipe](https://github.com/becauro/sd-011-project-recipes-app/tree/main-group-9)
 
   * Plataforma Web de Receitas
   * Tecnologias: React, Redux e CSS
