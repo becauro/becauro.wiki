@@ -26,11 +26,11 @@ Caso não tenhas entendido nada até aqui sobre esse aviso, considere apenas seg
 
  * ### Normais
 
-   #### [Store Manager (BACKEND)](https://github.com/becauro/store_manager)
+     * #### [Store Manager (BACKEND)](https://github.com/becauro/store_manager)
 
-   * API para gerenciamento de Produtos e Vendas.
-   * Tecnologias: MongoDB, Node.js, Express.
-   * Arquitetura: MSC 
+          * API para gerenciamento de Produtos e Vendas.
+          * Tecnologias: MongoDB, Node.js, Express.
+          * Arquitetura: MSC 
 
  ### sd-011
 
