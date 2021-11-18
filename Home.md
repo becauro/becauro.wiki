@@ -1,5 +1,12 @@
 # Bem vindo ao Wiki do meu portfolio
 
+Estou adicionando e organizando ainda. Tem mais uns 10 ou 20 pra adicionar aqui ainda.
+Estou fazendo aos poucos.
+
+Todavia, se preferir, pode "stalkear" meu github para ver os demais projetos da "sd-011" que fiz. 
+
+Só recomendo ler o aviso abaixo antes disso.
+
 ## Aviso importante sobre repositórios "sd-011"
 
 1. Existem vários projetos que fiz pela [Trybe](https://github.com/tryber), mas aqui quero me referir, especificamente, aos repositórios que começam com nome "sd-011".
