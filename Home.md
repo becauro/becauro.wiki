@@ -1,9 +1,10 @@
 # Bem vindo ao Wiki do meu portfolio
 
-Estou adicionando e organizando ainda. Tem mais uns 10 ou 20 pra adicionar aqui ainda.
-Estou fazendo aos poucos.
+Estou adicionando e organizando esse Wiki ainda.
+Devo adicionar mais uma dezena de projetos espalhados que tenho aqui no Github.
+Estou fazendo esse processo aos poucos.
 
-Todavia, se preferir, pode "stalkear" meu github para ver os demais projetos da "sd-011" que fiz. 
+Todavia, se preferir, pode "stalkear" para ver os demais projetos da "sd-011" que fiz. 
 
 Só recomendo ler o aviso abaixo antes disso.
 
