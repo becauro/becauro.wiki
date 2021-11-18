@@ -6,7 +6,7 @@ Estou fazendo esse processo aos poucos.
 
 Todavia, se preferir, pode me "stalkear" para ver os demais projetos "sd-011" que fiz. 
 
-Só recomendo ler o aviso abaixo antes disso.
+Só recomendo ler o aviso, abaixo, antes disso.
 
 ## Aviso importante sobre repositórios "sd-011"
 
@@ -57,10 +57,13 @@ Caso não tenhas entendido nada até aqui sobre esse aviso, considere apenas seg
 
     * #### [Recipes App (FRONTEND) - Feito em Equipe](https://github.com/becauro/sd-011-project-recipes-app/tree/main-group-9)
 
-         * Plataforma Web de Receitas.
+         * Plataforma Web de Receitas. Consome APIs públicas.
          * Tecnologias: React, Redux e CSS.
 
+   * #### [Trivia (FRONTEND) - Feito em Equipe](https://github.com/becauro/sd-011-project-trivia-react-redux/tree/main-group-35)
 
+        * Jogo estilo _Show do Milhão_. Consome APIs públicas.
+        * Tecnologias: React e Redux
 
 
 
