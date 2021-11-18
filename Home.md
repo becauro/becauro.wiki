@@ -30,7 +30,13 @@ Caso não tenhas entendido nada até aqui sobre esse aviso, considere apenas seg
 
           * API para gerenciamento de Produtos e Vendas.
           * Tecnologias: MongoDB, Node.js, Express.
-          * Arquitetura: MSC 
+          * Arquitetura: MSC
+
+     * #### [ToDo List (FRONTEND)](https://github.com/becauro/todo-front)
+
+          * Gerenciador de Lista de Tarefas.
+          * Tecnologias: React, Bootstrap, CSS e Heroku.
+
 
  * ### sd-011
 
@@ -40,18 +46,18 @@ Caso não tenhas entendido nada até aqui sobre esse aviso, considere apenas seg
 
          * API para gerenciamento de Receitas.
          * Tecnologias: MongoDB, Node.js, Express e JWT.
-         * Arquitetura: MSC
+         * Arquitetura: MSC.
 
     * #### [Talker Manager (BACKEND)](https://github.com/becauro/sd-011-project-talker-manager/tree/michel-pereira-talker-manager)
 
          * API para gerenciamento de Palestrantes.
          * Tecnologias: MongoDB, Node.js e Express.
-         * Arquitetura: MSC
+         * Arquitetura: MSC.
 
     * #### [Recipes App (FRONTEND) - Feito em Equipe](https://github.com/becauro/sd-011-project-recipes-app/tree/main-group-9)
 
-         * Plataforma Web de Receitas
-         * Tecnologias: React, Redux e CSS
+         * Plataforma Web de Receitas.
+         * Tecnologias: React, Redux e CSS.
 
 
 
