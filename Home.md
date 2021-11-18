@@ -1,0 +1,49 @@
+# Bem vindo ao meu Wiki de portfólio
+
+## Aviso importante sobre repositórios "sd-011"
+
+1. Existem vários projetos que fiz pela [Trybe](https://github.com/tryber), mas aqui quero me referir, especificamente, aos repositórios que começam com nome "sd-011".
+Por isso --- por ter sido feito pela Trybe --- preferi "forka-los" de inicio e ir deixando aqui, depois vou organizando melhor.
+A questão é que: Por serem um fork, vieram, também, branches dos demais colegas Trybe.
+
+2. Sendo assim, nesses projetos (sd-011) não reparem no amontoados de outras branches presentes ali, nem mesmo considerem a branch **main/master**, por ora, pois estas contêm, apenas, o Readme e alguns arquivos de configuração. 
+
+3. Devido isso, pra facilitar, já estou deixando, a seguir, alguns projetos "linkados" direto para a minha branch (com meu nome)
+
+4. Posteriormente irei fazer um novo repositório de cada um, contendo apenas as minhas branches e tudo mais organizado e sucinto. Esses links são provisórios.
+
+
+## Projetos
+
+### Normais
+
+#### [Store Manager (BACKEND)](https://github.com/becauro/store_manager)
+
+   * API para gerenciamento de Produtos e Vendas.
+   * Tecnologias: MongoDB, Node.js, Express.
+   * Arquitetura: MSC 
+
+
+### sd-011
+
+
+#### [CookMaster (BACKEND)](https://github.com/becauro/sd-011-cookmaster/tree/michel-pereira-cookmaster)
+
+   * API para gerenciamento de Palestrantes.
+   * Tecnologias: MongoDB, Node.js, Express e JWT.
+   * Arquitetura: MSC
+
+#### [Talker Manager (BACKEND)](https://github.com/becauro/sd-011-project-talker-manager)
+
+   * API para gerenciamento de Palestrantes.
+   * Tecnologias: MongoDB, Node.js e Express.
+   * Arquitetura: MSC
+
+
+
+
+
+
+
+
+
