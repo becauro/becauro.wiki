@@ -1,4 +1,4 @@
-# Bem vindo ao meu Wiki de portfólio
+# Bem vindo ao Wiki do meu portfólio
 
 ## Aviso importante sobre repositórios "sd-011"
 
