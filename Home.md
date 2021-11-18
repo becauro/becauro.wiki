@@ -48,7 +48,7 @@ Caso não tenhas entendido nada até aqui sobre esse aviso, considere apenas seg
          * Tecnologias: MongoDB, Node.js e Express.
          * Arquitetura: MSC
 
-   * #### [Recipes App (FRONTEND) - Feito em Equipe](https://github.com/becauro/sd-011-project-recipes-app/tree/main-group-9)
+    * #### [Recipes App (FRONTEND) - Feito em Equipe](https://github.com/becauro/sd-011-project-recipes-app/tree/main-group-9)
 
         * Plataforma Web de Receitas
         * Tecnologias: React, Redux e CSS
