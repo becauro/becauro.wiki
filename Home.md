@@ -4,7 +4,7 @@ Estou adicionando e organizando esse Wiki ainda.
 Devo adicionar mais uma dezena de projetos espalhados que tenho aqui no Github.
 Estou fazendo esse processo aos poucos.
 
-Todavia, se preferir, pode "stalkear" para ver os demais projetos da "sd-011" que fiz. 
+Todavia, se preferir, pode me "stalkear" para ver os demais projetos "sd-011" que fiz. 
 
 Só recomendo ler o aviso abaixo antes disso.
 
