@@ -16,12 +16,13 @@ A questão é que: Por serem um fork, vieram, também, branches dos demais coleg
 
 2. Sendo assim, nesses projetos (sd-011) não reparem no amontoados de outras branches presentes ali, nem mesmo considerem a branch **main/master**, por ora, pois estas contêm, apenas, o Readme e alguns arquivos de configuração. 
 
-3. Devido isso, pra adiantar e facilitar a vida dos recrutadores que visitem meu perfil, já estou deixando a seguir alguns projetos do **portfolio** "linkados" direto para a minha branch (com meu nome). 
-
-Caso não tenhas entendido nada até aqui sobre esse aviso, considere apenas seguir os links deixado seção de projetos, abaixo, que você já terá acesso ao meu **portfolio de projetos**. Simples.
+3. Devido isso, pra adiantar e facilitar a vida dos recrutadores que visitem meu perfil, já estou deixando esse projetos **sd-011** "linkados" diretamente com a minha branch (que são as branch que têm meu nome), pare que tenham acesso ao meu projeto e não fiquem perdidos em uma montanha de branches "alheias". 
 
 4. Posteriormente irei fazer um novo repositório de cada um, contendo apenas as minhas branches e tudo mais organizado e sucinto. Esses links são provisórios.
 
+**ATENÇÃO**: Caso não tenhas entendido nada até aqui sobre o aviso, considere apenas seguir os links deixados a seguir (seção de projetos), pois esses são os projetos do meu **portfolio**. Simples. 
+
+Aceito **Code Review**
 
 ## Projetos
 
