@@ -13,7 +13,7 @@ Por isso --- por ter sido feito pela Trybe --- preferi "forka-los" de inicio e i
 A questão é que: Por serem um fork, vieram, também, branches dos demais colegas da Trybe.
 
 2. Sendo assim, nesses projetos (sd-011) não reparem no amontoados de outras branches presentes ali, nem mesmo considerem a branch **main/master**, por ora, pois estas contêm, apenas, o Readme e alguns arquivos de configuração. 
-Não vem ao caso explicar mais detalhes sobre isso, visto que brevemente pretendo atualizar todos esses repositórios de forma que não precise mais existir esse aviso.
+Não vem ao caso explicar mais detalhes sobre isso, visto que brevemente pretendo atualizar todos esses repositórios, de forma que não precise mais existir todo esse aviso.
 
 3. Devido isso, pra adiantar e facilitar a vida dos recrutadores que visitem meu perfil, já estou deixando esse projetos **sd-011** "linkados" diretamente com a minha branch (que são as branch que têm meu nome), pare que tenham acesso ao meu projeto e não fiquem perdidos em uma montanha de branches "alheias". 
 
