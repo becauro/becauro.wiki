@@ -1,12 +1,10 @@
 # Bem vindo ao Wiki do meu portfolio
 
-Estou adicionando e organizando esse Wiki ainda.
+Estou atualizando e organizando esse Wiki ainda.
 Devo adicionar mais uma dezena de projetos espalhados que tenho aqui no Github.
-Estou fazendo esse processo aos poucos, pois **tenho mais de 20 projetos feitos** e preciso ver quais fazem mais sentido por aqui.
+Estou fazendo esse processo aos poucos, pois **tenho mais de 20 projetos feitos** e preciso ver quais fazem mais sentido adicionar aqui.
 
-Todavia, se preferir, pode me "stalkear" para ver os demais projetos "sd-011" que fiz. 
-
-Só recomendo ler o aviso, abaixo, antes disso.
+Todavia, se preferir ver logo todos esses projetos, pode me "stalkear" na seção de repositórios, porém como a maioria são projetos em que o repositório começam com o nome "sd-011", recomendo ler o **aviso abaixo** antes, para que entenda um peculiaridade e consiga localizar a branch certa sem ficar perdido.
 
 ## Aviso importante sobre repositórios "sd-011"
 
