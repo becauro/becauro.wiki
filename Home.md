@@ -4,7 +4,7 @@ Estou **atualizando** e organizando esse Wiki ainda.
 Devo adicionar mais uma dezena de projetos que tenho espalhados aqui no Github.
 Estou fazendo esse processo aos poucos, pois **tenho mais de 20 deles** e preciso ver quais fazem mais sentido adicionar aqui.
 
-Todavia, se preferir ver logo todos **antes desta atualização ficar completa**, pode me "stalkear" na [seção de repositórios](https://github.com/becauro?tab=repositories). Porém, como atualmente a maioria desses projetos de portfolio são aqueles em que o nome do repositório começa com "sd-011", recomendo ler o **aviso abaixo** antes, para que **entenda uma determinada peculiaridade** e consiga localizar a branch certa sem ficar perdido.
+Todavia, se preferir ver logo todos **antes desta atualização ficar completa**, pode me "stalkear" na [seção de repositórios](https://github.com/becauro?tab=repositories). **Porém**, como atualmente a maioria desses projetos de portfolio são aqueles em que o nome do repositório começa com "sd-011", recomendo ler o **aviso abaixo** antes, para que **entenda uma determinada peculiaridade** e consiga localizar a branch certa sem ficar perdido.
 
 ## Aviso importante sobre repositórios "sd-011"
 
