@@ -10,7 +10,7 @@ Todavia, se preferir ver logo todos meus projetos, pode me "stalkear" na [seçã
 
 1. Existem vários projetos que fiz pela [Trybe](https://github.com/tryber), mas aqui quero me referir, especificamente, aos repositórios que começam com nome "sd-011".
 Por isso --- por ter sido feito pela Trybe --- preferi "forka-los" de inicio e ir deixando aqui, depois vou organizando melhor.
-A questão é que: Por serem um fork, vieram, também, branches dos demais colegas.
+A questão é que: Por serem um fork, vieram, também, branches dos demais colegas da Trybe.
 
 2. Sendo assim, nesses projetos (sd-011) não reparem no amontoados de outras branches presentes ali, nem mesmo considerem a branch **main/master**, por ora, pois estas contêm, apenas, o Readme e alguns arquivos de configuração. 
 
