@@ -2,7 +2,7 @@
 
 Estou adicionando e organizando esse Wiki ainda.
 Devo adicionar mais uma dezena de projetos espalhados que tenho aqui no Github.
-Estou fazendo esse processo aos poucos.
+Estou fazendo esse processo aos poucos, pois **tenho mais de 20 projetos feitos** e preciso ver quais fazem mais sentido por aqui.
 
 Todavia, se preferir, pode me "stalkear" para ver os demais projetos "sd-011" que fiz. 
 
