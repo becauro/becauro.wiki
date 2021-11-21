@@ -15,7 +15,7 @@ A questão chave aqui é que: Por serem provenientes de um fork, vieram, também
 2. Acredito que, com a explicação acima, faz sentido também avisar que as branches **main/master**, por ora,também não devem ser consideradas, pois contêm, apenas, o Readme e alguns arquivos de configuração. 
 Não vem ao caso entrar em mais detalhes sobre esse assunto, visto que brevemente pretendo atualizar esses repositórios, de forma que não precise mais existir esse aviso enorme. :upside_down_face: 
 
-3. Dito isso, pra adiantar e facilitar a vida das pessoas que visualizam meu perfil em busca de conhecer o portfolio, aqui nesse Wiki estou deixando os projetos (**sd-011**) já "linkados" diretamente com a minha branch. 
+3. Dito isso, pra adiantar e facilitar a vida das pessoas que visualizam meu perfil em busca de conhecer o portfolio, estou deixando os projetos (**sd-011**) já "linkados" diretamente com a minha branch. 
 
 **ATENÇÃO**: Caso não tenhas entendido nada até aqui sobre o aviso, considere apenas seguir os links deixados a seguir (seção de projetos), se quiser conhecer os projetos do meu **portfolio**.
 
