@@ -9,19 +9,17 @@ Todavia, se preferir ver logo todos **antes desta atualização ficar completa**
 ## Aviso importante sobre repositórios "sd-011"
 
 1. Existem vários projetos que fiz pela [Trybe](https://github.com/tryber), mas aqui quero me referir, especificamente, aos repositórios que começam com nome "sd-011".
-Por isso --- por ter sido feito pela Trybe --- preferi "forka-los" de inicio e ir deixando aqui, depois vou organizando melhor.
-A questão é que: Por serem um fork, vieram, também, branches dos demais colegas da Trybe.
+Por isso, por ter sido feito através da Trybe, preferi "forka-los" de inicio e ir adicionando-os aqui; depois vou organizando melhor.
+A questão chave aqui é que: Por serem provenientes de um fork, vieram, também, branches dos demais colegas da Trybe, que também fizeram o mesmo projeto de forma separada. Por isso que nos repositórios "sd-011" existe mais de 100 branches com o mesmo projeto e apenas uma delas é a minha: que são sempre as branches que começam com nome **michel-pereira**
 
-2. Sendo assim, nesses projetos (sd-011) não reparem no amontoados de outras branches presentes ali, nem mesmo considerem a branch **main/master**, por ora, pois estas contêm, apenas, o Readme e alguns arquivos de configuração. 
-Não vem ao caso explicar mais detalhes sobre isso, visto que brevemente pretendo atualizar todos esses repositórios, de forma que não precise mais existir todo esse aviso.
+2. Acredito que, com a explicação acima, faz sentido também avisar que as branches **main/master**, por ora,também não devem ser consideradas, pois contêm, apenas, o Readme e alguns arquivos de configuração. 
+Não vem ao caso entrar em mais detalhes sobre esse assunto, visto que brevemente pretendo atualizar esses repositórios, de forma que não precise mais existir esse aviso enorme. :upside_down_face: 
 
-3. Devido isso, pra adiantar e facilitar a vida dos recrutadores que visitem meu perfil, já estou deixando esse projetos **sd-011** "linkados" diretamente com a minha branch (que são as branch que têm meu nome), pare que tenham acesso ao meu projeto e não fiquem perdidos em uma montanha de branches "alheias". 
+3. Dito isso, pra adiantar e facilitar a vida das pessoas que visualizam meu perfil em busca de conhecer o portfolio, aqui nesse Wiki estou deixando os projetos (**sd-011**) já "linkados" diretamente com a minha branch. 
 
-4. Posteriormente irei fazer um novo repositório de cada um, contendo apenas as minhas branches e tudo mais organizado e sucinto. Esses links são provisórios.
+**ATENÇÃO**: Caso não tenhas entendido nada até aqui sobre o aviso, considere apenas seguir os links deixados a seguir (seção de projetos), se quiser conhecer os projetos do meu **portfolio**.
 
-**ATENÇÃO**: Caso não tenhas entendido nada até aqui sobre o aviso, considere apenas seguir os links deixados a seguir (seção de projetos), pois esses são os projetos do meu **portfolio**. Simples. 
-
-Aceito **Code Review**
+Aceito **Code Review**. :smiley: 
 
 ## Projetos
 
