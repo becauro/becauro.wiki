@@ -66,7 +66,8 @@ Aproveite e faça logo um **Code Review**. :smiley:
 
    * #### [Trivia (FRONTEND) - Feito em Equipe](https://github.com/becauro/sd-011-project-trivia-react-redux/tree/main-group-35)
 
-        * Jogo estilo _Show do Milhão_. Consome APIs públicas.
+        * Jogo estilo _Show do Milhão_. 
+        * Consome APIs públicas que fornecem as perguntas e respostas.
         * Tecnologias: React e Redux
 
 
