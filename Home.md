@@ -8,9 +8,9 @@ Todavia, se preferir ver logo todos **antes desta atualização ficar completa**
 
 ## Aviso importante sobre repositórios "sd-011"
 
-**ATENÇÃO**: Esse aviso é importante porque explica o motivo dos repositórios "sd-011", na (seção [projetos](#projetos)), terem mais de 100 branches e qual a branch deve ser considerada.
+**ATENÇÃO**: **Esse aviso é importante porque explica o motivo dos repositórios "sd-011", na (seção [projetos](#projetos)), terem mais de 100 branches e qual a branch deve ser considerada.**
 
-1. Existem vários projetos que fiz pela [Trybe](https://github.com/tryber), mas aqui quero me referir, especificamente, aos repositórios que começam com nome "sd-011".
+* Existem vários projetos que fiz pela [Trybe](https://github.com/tryber), mas aqui quero me referir, especificamente, aos repositórios que começam com nome "sd-011".
 Por isso, por ter sido feito através da Trybe, preferi "forka-los" de inicio e ir adicionando-os aqui; depois vou organizando melhor.
 
 A questão é que, por serem forkados, vieram, também, branches dos demais colegas da Trybe, que também fizeram o mesmo projeto de forma separada. Por isso que nos repositórios "sd-011" existe mais de 100 branches com o mesmo projeto e apenas uma delas é a minha: que são sempre as branches que começam com nome **michel-pereira**.
@@ -18,10 +18,10 @@ A questão é que, por serem forkados, vieram, também, branches dos demais cole
 **Pergunta**: "Se são seus projetos, por que foram forkados ?"
 **Resposta**: Como já disse, os fiz através da Trybe, portanto, os push também foram feitos, apenas, para o repositório deles e ainda não tive tempo de separá-los, visto que precisarei, também, fazer uma boa limpeza no Readme. 
 
-2. Acredito que, com a explicação acima, faz sentido também avisar que as branches **main/master**, por ora,também não devem ser consideradas, pois contêm, apenas, o Readme e alguns arquivos de configuração. 
+* Acredito que, com a explicação acima, faz sentido também avisar que as branches **main/master**, por ora,também não devem ser consideradas, pois contêm, apenas, o Readme e alguns arquivos de configuração. 
 Não vem ao caso entrar em mais detalhes sobre esse assunto, visto que brevemente pretendo atualizar esses repositórios, de forma que não precise mais existir esse aviso enorme. :upside_down_face: 
 
-3. Dito isso, pra adiantar e facilitar a vida das pessoas que visualizam meu perfil em busca de conhecer o portfolio, estou deixando os projetos (**sd-011**) já "linkados" diretamente com a minha branch.
+* Dito isso, pra adiantar e facilitar a vida das pessoas que visualizam meu perfil em busca de conhecer o portfolio, estou deixando os projetos (**sd-011**) já "linkados" diretamente com a minha branch.
 
 Achei melhor exibir um portfolio assim e ser transparente, do que não mostrar NADA.
 
