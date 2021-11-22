@@ -16,7 +16,8 @@ Por isso, por ter sido feito através da Trybe, preferi "forka-los" de inicio e 
 A questão é que, por serem forkados, vieram, também, branches dos demais colegas da Trybe, que também fizeram o mesmo projeto de forma separada. Por isso que nos repositórios "sd-011" existe mais de 100 branches com o mesmo projeto e apenas uma delas é a minha: que são sempre as branches que começam com nome **michel-pereira**.
 
 **Pergunta**: "Se são teus projetos, por que foram forkados ?"
-**Resposta**: Como já disse, os fiz através da Trybe, portanto os pushes também foram feitos, apenas, para o repositório deles e ainda não tive tempo de separá-los, visto que precisarei, também, fazer uma boa limpeza no Readme. 
+**Resposta**: Como já disse, os fiz através da Trybe, portanto os pushes também foram feitos, apenas, para o repositório deles e ainda não tive tempo de separá-los, visto que precisarei, também, fazer uma boa organização no Readme de cada projeto.
+Para não ficar sem portfolio, preferi ir postanto-os pra depois atualizá-los. 
 
 * Acredito que, com a explicação acima, faz sentido também avisar que as branches **main/master**, por ora,também não devem ser consideradas, pois contêm, apenas, o Readme e alguns arquivos de configuração. 
 Não vem ao caso entrar em mais detalhes sobre esse assunto, visto que brevemente pretendo atualizar esses repositórios, de forma que não precise mais existir esse aviso enorme.
