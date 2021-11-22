@@ -23,9 +23,7 @@ Não vem ao caso entrar em mais detalhes sobre esse assunto, visto que brevement
 
 * Dito isso, pra adiantar e facilitar a vida das pessoas que visualizam meu perfil em busca de conhecer o portfolio, estou deixando os projetos (**sd-011**) já "linkados" diretamente com a minha branch.
 
-Achei melhor exibir um portfolio assim e ser transparente, do que não mostrar NADA.
-
-Aceito **Code Review**. :smiley: 
+Aproveite e faça logo um **Code Review**. :smiley: 
 
 ---
 ## Projetos
