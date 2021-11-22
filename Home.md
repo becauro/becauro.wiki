@@ -4,11 +4,11 @@ Estou **atualizando** e organizando esse Wiki ainda.
 Devo adicionar mais uma dezena de projetos que tenho espalhados aqui no Github.
 Estou fazendo esse processo aos poucos, pois **tenho mais de 20 deles** e preciso ver quais fazem mais sentido adicionar aqui.
 
-Todavia, se preferir ver logo todos **antes desta atualização ficar completa**, pode me "stalkear" na [seção de repositórios](https://github.com/becauro?tab=repositories). **Porém**, como atualmente a maioria desses projetos de portfolio são aqueles em que o nome do repositório começa com "sd-011", recomendo ler o **aviso abaixo** antes, para que **entenda uma determinada peculiaridade** e consiga localizar a branch certa, sem ficar perdido quando for buscá-los pela [seção de repositórios](https://github.com/becauro?tab=repositories).
+Todavia, se preferir ver logo todos **antes desta atualização ficar completa**, pode me "stalkear" na [seção de repositórios](https://github.com/becauro?tab=repositories). **Porém**, como atualmente a maioria desses projetos de portfolio são aqueles em que o nome do repositório começa com "sd-011", recomendo ler o **aviso abaixo** antes, para que **entenda uma determinada peculiaridade** e consiga localizar a branch certa, sem ficar perdido, mesmo quando for buscar pela [seção de repositórios](https://github.com/becauro?tab=repositories).
 
 ## Aviso importante sobre repositórios "sd-011"
 
-**ATENÇÃO**: **Esse aviso é importante porque explica o motivo dos repositórios "sd-011", na (seção [projetos](#projetos)), terem mais de 100 branches e qual a branch deve ser considerada.**
+**ATENÇÃO**: **Esse aviso é importante porque explica o motivo dos repositórios "sd-011", incluindo também os da (seção [projetos](#projetos)), terem mais de 100 branches e qual a branch deve ser considerada.**
 
 * Existem vários projetos que fiz pela [Trybe](https://github.com/tryber), mas aqui quero me referir, especificamente, aos repositórios que começam com nome "sd-011".
 Por isso, por ter sido feito através da Trybe, preferi "forka-los" de inicio e ir adicionando-os aqui; depois vou organizando melhor.
