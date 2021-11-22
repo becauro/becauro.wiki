@@ -8,7 +8,7 @@ Todavia, se preferir ver logo todos **antes desta atualização ficar completa**
 
 ## Aviso importante sobre repositórios "sd-011"
 
-**ATENÇÃO**: Caso não queira ler esse aviso, ou após ler não tenha entendido, considere apenas acessar os links deixados a seguir (seção [projetos](#projetos)), para ter acesso aos projetos do **portfolio**.
+**ATENÇÃO**: Esse aviso é importante porque explica o motivo dos repositórios "sd-011", na (seção [projetos](#projetos)), terem mais de 100 branches e qual a branch deve ser considerada.
 
 1. Existem vários projetos que fiz pela [Trybe](https://github.com/tryber), mas aqui quero me referir, especificamente, aos repositórios que começam com nome "sd-011".
 Por isso, por ter sido feito através da Trybe, preferi "forka-los" de inicio e ir adicionando-os aqui; depois vou organizando melhor.
