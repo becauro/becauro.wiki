@@ -26,6 +26,7 @@ Não vem ao caso entrar em mais detalhes sobre esse assunto, visto que brevement
 Achei melhor exibir um portfolio assim e ser transparente, do que não mostrar NADA.
 
 Aceito **Code Review**. :smiley: 
+
 ---
 ## Projetos
 
