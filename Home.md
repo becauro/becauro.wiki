@@ -34,14 +34,14 @@ Aproveite e faça logo um **Code Review**. :smiley:
      * #### [Store Manager (BACKEND)](https://github.com/becauro/store_manager)
 
           * **Projeto:** API para gerenciamento de Produtos e Vendas.
-          * **Tecnologias:** MongoDB, Node.js, Express.
-          * **Arquitetura:** MSC
+          * **Tecnologias:** Node.js, Express e MongoDB.
+          * **Arquitetura:** MSC.
 
     * #### [Blog API (BACKEND)](https://github.com/becauro/blog_api)
 
          * **Projeto:** API para gerenciamento de um Blog.
-         * **Tecnologias:** Node.js, Express, MySQL(Sequelize) e JWT
-         * **Arquitetura:** MSC
+         * **Tecnologias:** Node.js, Express, MySQL(Sequelize) e JWT.
+         * **Arquitetura:** MSC.
 
      * #### [ToDo List (FRONTEND)](https://github.com/becauro/todo-front)
 
@@ -57,13 +57,13 @@ Aproveite e faça logo um **Code Review**. :smiley:
          **Observação**: Esse projeto não tem a ver com o projeto **Recipes App (FrontEnd)**, listado abaixo.
 
          * **Projeto:** API para gerenciamento de Receitas.
-         * **Tecnologias:** MongoDB, Node.js, Express e JWT.
+         * **Tecnologias:** Node.js, Express, MongoDB e JWT.
          * **Arquitetura:** MSC.
      -->
     * #### [Talker Manager (BACKEND)](https://github.com/becauro/sd-011-project-talker-manager/tree/michel-pereira-talker-manager)
 
          * **Projeto:** API para gerenciamento de Palestrantes.
-         * **Tecnologias:** MongoDB, Node.js e Express.
+         * **Tecnologias:** Node.js, Express e MongoDB.
          * **Arquitetura:** MSC.
 
     * #### [Recipes App (FRONTEND) - Feito em Equipe](https://github.com/becauro/sd-011-project-recipes-app/tree/main-group-9)
