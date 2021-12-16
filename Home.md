@@ -45,7 +45,7 @@ Aproveite e faça logo um **Code Review**. :smiley:
 
  * ### sd-011
 
-     <-- * #### [CookMaster (BACKEND)](https://github.com/becauro/sd-011-cookmaster/tree/michel-pereira-cookmaster)
+     <!-- * #### [CookMaster (BACKEND)](https://github.com/becauro/sd-011-cookmaster/tree/michel-pereira-cookmaster)
 
          **Observação**: Esse projeto não tem a ver com o projeto **Recipes App (FrontEnd)**, listado abaixo.
 
