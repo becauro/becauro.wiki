@@ -31,7 +31,7 @@ Aproveite e faça logo um **Code Review**. :smiley:
 
  * ### Normais
 
-     * #### [Store Manager (BACKEND)](https://github.com/becauro/store_manager)
+     * #### [Store Manager (BACKEND)](https://github.com/becauro/store_manager/tree/main)
 
           * **Projeto:** API para gerenciamento de Produtos e Vendas.
           * **Tecnologias:** Node.js, Express e MongoDB.
