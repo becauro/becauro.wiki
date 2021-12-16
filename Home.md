@@ -45,14 +45,14 @@ Aproveite e faça logo um **Code Review**. :smiley:
 
  * ### sd-011
 
-     * #### [CookMaster (BACKEND)](https://github.com/becauro/sd-011-cookmaster/tree/michel-pereira-cookmaster)
+     <-- * #### [CookMaster (BACKEND)](https://github.com/becauro/sd-011-cookmaster/tree/michel-pereira-cookmaster)
 
          **Observação**: Esse projeto não tem a ver com o projeto **Recipes App (FrontEnd)**, listado abaixo.
 
          * **Projeto:** API para gerenciamento de Receitas.
          * **Tecnologias:** MongoDB, Node.js, Express e JWT.
          * **Arquitetura:** MSC.
-
+     -->
     * #### [Talker Manager (BACKEND)](https://github.com/becauro/sd-011-project-talker-manager/tree/michel-pereira-talker-manager)
 
          * **Projeto:** API para gerenciamento de Palestrantes.
