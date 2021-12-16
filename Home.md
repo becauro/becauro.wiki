@@ -33,14 +33,14 @@ Aproveite e faça logo um **Code Review**. :smiley:
 
      * #### [Store Manager (BACKEND)](https://github.com/becauro/store_manager)
 
-          * API para gerenciamento de Produtos e Vendas.
-          * Tecnologias: MongoDB, Node.js, Express.
-          * Arquitetura: MSC
+          * **Projeto:** API para gerenciamento de Produtos e Vendas.
+          * **Tecnologias:** MongoDB, Node.js, Express.
+          * **Arquitetura:** MSC
 
      * #### [ToDo List (FRONTEND)](https://github.com/becauro/todo-front)
 
-          * Gerenciador de Lista de Tarefas.
-          * Tecnologias: React, Bootstrap, CSS e Heroku.
+          * **Projeto:** Gerenciador de Lista de Tarefas.
+          * **Tecnologias:** React, Bootstrap, CSS e Heroku.
 
 
  * ### sd-011
@@ -49,26 +49,25 @@ Aproveite e faça logo um **Code Review**. :smiley:
 
          **Observação**: Esse projeto não tem a ver com o projeto **Recipes App (FrontEnd)**, listado abaixo.
 
-         * API para gerenciamento de Receitas.
-         * Tecnologias: MongoDB, Node.js, Express e JWT.
-         * Arquitetura: MSC.
+         * **Projeto:** API para gerenciamento de Receitas.
+         * **Tecnologias:** MongoDB, Node.js, Express e JWT.
+         * **Arquitetura:** MSC.
 
     * #### [Talker Manager (BACKEND)](https://github.com/becauro/sd-011-project-talker-manager/tree/michel-pereira-talker-manager)
 
-         * API para gerenciamento de Palestrantes.
-         * Tecnologias: MongoDB, Node.js e Express.
-         * Arquitetura: MSC.
+         * **Projeto:** API para gerenciamento de Palestrantes.
+         * **Tecnologias:** MongoDB, Node.js e Express.
+         * **Arquitetura:** MSC.
 
     * #### [Recipes App (FRONTEND) - Feito em Equipe](https://github.com/becauro/sd-011-project-recipes-app/tree/main-group-9)
 
-         * Plataforma Web de Receitas. Consome APIs públicas.
-         * Tecnologias: React, Redux e CSS.
+         * **Projeto:** Plataforma Web de Receitas. Consome APIs públicas para exibir as comidas e bebidas.
+         * **Tecnologias:** React, Redux e CSS.
 
    * #### [Trivia (FRONTEND) - Feito em Equipe](https://github.com/becauro/sd-011-project-trivia-react-redux/tree/main-group-35)
 
-        * Jogo estilo _Show do Milhão_. 
-        * Consome APIs públicas que fornecem as perguntas e respostas.
-        * Tecnologias: React e Redux
+        * **Projeto:** Jogo estilo _Show do Milhão_. Consome uma API pública para exibir as perguntas e respostas.
+        * **Tecnologias:** React e Redux
 
 
 
