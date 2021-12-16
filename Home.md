@@ -37,10 +37,17 @@ Aproveite e faça logo um **Code Review**. :smiley:
           * **Tecnologias:** MongoDB, Node.js, Express.
           * **Arquitetura:** MSC
 
+    * #### [Blog API (BACKEND)](https://github.com/becauro/blog_api)
+
+          * **Projeto:** API para gerenciamento de um Blog.
+          * **Tecnologias:** Node.js, Express, MySQL(Sequelize) e JWT
+          * **Arquitetura:** MSC
+
      * #### [ToDo List (FRONTEND)](https://github.com/becauro/todo-front)
 
           * **Projeto:** Modesto FrontEnd de um Gerenciador de Lista de Tarefas.
           * **Tecnologias:** React, Bootstrap, CSS e Heroku.
+
 
 
  * ### sd-011
