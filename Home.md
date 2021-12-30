@@ -46,7 +46,7 @@ Aproveite e faça logo um **Code Review**. :smiley:
 
     * #### [Blog API (BACKEND)](https://github.com/becauro/blog_api)
 
-         * **Projeto:** API para gerenciamento de um Blog.
+         * **Projeto:** API para gerenciamento de Posts e Usuários ("blogueiros") de um Blog.
          * **Tecnologias:** Node.js, Express, MySQL(Sequelize) e JWT.
          * **Arquitetura:** MSC.
 
