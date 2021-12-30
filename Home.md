@@ -18,12 +18,8 @@ A questão é que, por serem forkados, vieram, também, branches dos demais cole
 
 **Pergunta**: "Se são teus projetos, por que foram forkados ?"
 **Resposta**: Como já disse, os fiz através da Trybe, portanto os pushes também foram feitos, apenas, para o repositório deles e ainda não tive tempo de separá-los, visto que precisarei, também, fazer uma boa organização no Readme de cada projeto.
-Para não ficar sem portfolio, preferi ir postanto-os pra depois atualizá-los. 
+Para não ficar sem portfolio, preferi ir postanto-os pra depois atualizá-los.
 
-* Acredito que, com a explicação acima, faz sentido também avisar que as branches **main/master**, por ora, também não devem ser consideradas, pois contêm, apenas, o Readme e alguns arquivos de configuração. 
-Não vem ao caso entrar em mais detalhes sobre esse assunto, visto que brevemente pretendo atualizar esses repositórios, de forma que não precise mais existir esse aviso enorme.
-
-* Dito isso, pra adiantar e facilitar a vida das pessoas que visualizam meu perfil em busca de conhecer o portfolio, estou deixando os projetos (**sd-011**) já "linkados" diretamente com a minha branch.
 
 Aproveite e faça logo um **Code Review**. :smiley: 
 
