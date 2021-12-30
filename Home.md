@@ -31,11 +31,18 @@ Aproveite e faça logo um **Code Review**. :smiley:
 
  * ### Normais
 
-     * #### [Store Manager (BACKEND)](https://github.com/becauro/store_manager)
+     * #### [Games Store (BACKEND)](https://github.com/becauro/games-store-back)
 
-          * **Projeto:** API para gerenciamento de Produtos e Vendas.
+          * **Projeto:** API para gerenciamento de Produtos e Vendas de uma Loja de Games.
           * **Tecnologias:** Node.js, Express e MongoDB.
           * **Arquitetura:** MSC.
+          * **Tem Front ? SIM.
+
+     * #### [Games Store (FRONTEND)](https://github.com/becauro/games-store-front)
+
+          * **Projeto:** Aplicaçao Web de uma Loja de Games que consome uma API própria
+          * **Tecnologias:** JavaScript, React, Redux e CSS.
+          * **Tem Back ? SIM.
 
     * #### [Blog API (BACKEND)](https://github.com/becauro/blog_api)
 
