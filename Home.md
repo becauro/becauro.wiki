@@ -73,16 +73,21 @@ Aproveite e faça logo um **Code Review**. :smiley:
          * **Projeto:** API para gerenciamento de Palestrantes.
          * **Tecnologias:** Node.js, Express e MongoDB.
          * **Arquitetura:** MSC.
+         * **Branch**: main-pereira-talker-manager
 
     * #### [Recipes App (FRONTEND) - Feito em Equipe](https://github.com/becauro/sd-011-project-recipes-app/tree/main-group-9)
 
          * **Projeto:** Plataforma Web de Receitas. Consome APIs públicas para exibir as comidas e bebidas.
          * **Tecnologias:** React, Redux e CSS.
+         * **Branch**: main-group-9
+
 
    * #### [Trivia (FRONTEND) - Feito em Equipe](https://github.com/becauro/sd-011-project-trivia-react-redux/tree/main-group-35)
 
         * **Projeto:** Jogo estilo _Show do Milhão_. Consome uma API pública para exibir as perguntas e respostas.
         * **Tecnologias:** React, Redux e CSS.
+        * **Branch**: main-group-35
+
 
 
 
