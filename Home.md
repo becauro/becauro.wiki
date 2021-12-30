@@ -53,7 +53,8 @@ Aproveite e faça logo um **Code Review**. :smiley:
      * #### [ToDo List (FRONTEND)](https://github.com/becauro/todo-front)
 
           * **Projeto:** Modesto FrontEnd de um Gerenciador de Lista de Tarefas.
-          * **Tecnologias:** React, Bootstrap, CSS e Heroku.
+          * **Tecnologias:** React, Bootstrap, CSS.
+          * **Deployment:** Feito o CD (Continuous Deployment) usando GitHub vinculado ao Cloud do Heroku.
 
 
 
