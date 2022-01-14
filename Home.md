@@ -46,13 +46,14 @@ Aproveite e faça logo um **Code Review**. :smiley:
          * **Projeto:** API para gerenciamento de Posts e Usuários ("blogueiros") de um Blog.
          * **Tecnologias:** Node.js, Express, MySQL(Sequelize) e JWT.
          * **Arquitetura:** MSC.
+         * **Tem BACK ?** NÃO
 
      * #### [ToDo List (FRONTEND)](https://github.com/becauro/todo-front)
 
           * **Projeto:** Modesto FrontEnd de um Gerenciador de Lista de Tarefas.
           * **Tecnologias:** React, Bootstrap, CSS.
           * **Deployment:** Feito o CD (Continuous Deployment) usando GitHub vinculado ao Cloud do Heroku.
-
+          * **Tem BACK ?** NÃO, mas utilizei LocalStorage, puro, para persistir os dados.
 
 
  * ### sd-011
