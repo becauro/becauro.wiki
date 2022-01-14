@@ -78,13 +78,14 @@ Aproveite e faça logo um **Code Review**. :smiley:
          * **Projeto:** Plataforma Web de Receitas. Consome APIs públicas para exibir as comidas e bebidas.
          * **Tecnologias:** React, Redux e CSS.
          * **Branch**: main-group-9
-
+        * **Tem BACK ?** Consome uma API pública
 
    * #### [Trivia (FRONTEND) - Feito em Equipe](https://github.com/becauro/sd-011-project-trivia-react-redux/tree/main-group-35)
 
         * **Projeto:** Jogo estilo _Show do Milhão_. Consome uma API pública para exibir as perguntas e respostas.
         * **Tecnologias:** React, Redux e CSS.
         * **Branch**: main-group-35
+        * **Tem BACK ?** Consome uma API pública
 
 
 
