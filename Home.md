@@ -72,6 +72,7 @@ Aproveite e faça logo um **Code Review**. :smiley:
          * **Tecnologias:** Node.js, Express e MongoDB.
          * **Arquitetura:** MSC.
          * **Branch**: main-pereira-talker-manager
+        * **Tem FRONT ?** NÃO
 
     * #### [Recipes App (FRONTEND) - Feito em Equipe](https://github.com/becauro/sd-011-project-recipes-app/tree/main-group-9)
 
