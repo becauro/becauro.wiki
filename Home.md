@@ -46,7 +46,7 @@ Aproveite e faça logo um **Code Review**. :smiley:
          * **Projeto:** API para gerenciamento de Posts e Usuários ("blogueiros") de um Blog.
          * **Tecnologias:** Node.js, Express, MySQL(Sequelize) e JWT.
          * **Arquitetura:** MSC.
-         * **Tem BACK ?** NÃO
+         * **Tem FRONT ?** NÃO
 
      * #### [ToDo List (FRONTEND)](https://github.com/becauro/todo-front)
 
