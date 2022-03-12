@@ -1,7 +1,5 @@
 # Bem vindo ao Wiki do meu portfolio
 
-- <a href="#arquitetura-e-padroes">Arquitetura e padrões</a>
-
 Estou **atualizando** e organizando esse Wiki ainda.
 Devo adicionar mais uma dezena de projetos que tenho espalhados aqui no Github.
 Estou fazendo esse processo aos poucos, pois **tenho mais de 20 deles** e preciso ver quais fazem mais sentido adicionar aqui.
