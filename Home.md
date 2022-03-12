@@ -6,22 +6,16 @@ Estou **atualizando** e organizando esse Wiki ainda.
 Devo adicionar mais uma dezena de projetos que tenho espalhados aqui no Github.
 Estou fazendo esse processo aos poucos, pois **tenho mais de 20 deles** e preciso ver quais fazem mais sentido adicionar aqui.
 
-Todavia, se você já está acostumado com Github e preferir ver logo todos meus projetos **antes desta atualização ficar completa**, pode ir direito para a [seção de repositórios](https://github.com/becauro?tab=repositories) ou para [Seção de projetos](#projetos) dessa wiki. **Porém**, como atualmente a maioria desses projetos estão nesses repositórios que começa com o termo "sd-011", recomendo ler o **aviso abaixo** antes, para que consiga localizar a branch certa em alguns projetos.
+Todavia, se você já está acostumado com Github e preferir ver logo todos meus projetos **antes desta atualização ficar completa**, pode ir direito para a [seção de repositórios](https://github.com/becauro?tab=repositories) ou para [Seção de projetos](#projetos) dessa wiki.
 
 ## Aviso importante sobre repositórios "sd-011"
 
 **ATENÇÃO**: **Esse aviso é importante porque explica o motivo dos repositórios "sd-011", incluindo também os da (seção [projetos](#projetos)), terem mais de 100 branches e qual a branch deve ser considerada.**
 
-* Existem vários projetos que fiz pela [Trybe](https://github.com/tryber), mas aqui quero me referir, especificamente, aos repositórios que começam com nome "sd-011".
-Por isso, por ter sido feito através da Trybe, preferi "forka-los" de inicio e ir adicionando-os aqui; depois vou organizando melhor.
+* A maioria desses projetos eu fiz pela [Trybe](https://github.com/tryber), que são os repositórios que começam com nome "sd-011". Outros projetos foram reestruturados mesmo que na maioria das vez com a base de códigos também desenvolvida através da Trybe.
 
-A questão é que, por serem forkados, vieram, também, branches dos demais colegas da Trybe, que também fizeram o mesmo projeto de forma separada. Por isso que nos repositórios "sd-011" existe mais de 100 branches com o mesmo projeto e apenas uma delas é a minha: que são sempre as branches que começam com nome **michel-pereira**, ou com nome do meu grupo, quando tratar-se de projeto feito em equipe.
-**Note:** Todavia, os projetos acessados por meio dessa wiki já estão linkados com a branch certa.
-
-**Pergunta**: "Se são teus projetos, por que foram forkados ?"
-**Resposta**: Como já disse, os fiz através da Trybe, portanto os pushes também foram feitos, apenas, para o repositório deles e ainda não tive tempo de separá-los, visto que precisarei, também, fazer uma boa organização no Readme de cada projeto.
-Para não ficar sem portfolio, preferi ir postanto-os pra depois atualizá-los.
-
+O que preciso esclarecer aqui é que, por vários projetos mesmo sendo meus terem sido forkados, vieram, também, outras branches com nomes dos demais colegas da Trybe, que também fizeram o mesmo projeto, porém de forma separada. Por isso que nos repositórios "sd-011" existe mais de 100 branches com o mesmo projeto e apenas uma delas é a minha: que são sempre as branches que começam com nome **michel-pereira**, ou com nome do meu grupo, quando tratar-se de projeto feito em equipe.
+Todavia, os [projetos acessados por meio dessa wiki](#projetos) já estão linkados com a branch certa.
 
 Aproveite e faça logo um **Code Review**. :smiley: 
 
