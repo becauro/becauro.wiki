@@ -1,10 +1,12 @@
 # Bem vindo ao Wiki do meu portfolio
 
+- <a href="#arquitetura-e-padroes">Arquitetura e padrões</a>
+
 Estou **atualizando** e organizando esse Wiki ainda.
 Devo adicionar mais uma dezena de projetos que tenho espalhados aqui no Github.
 Estou fazendo esse processo aos poucos, pois **tenho mais de 20 deles** e preciso ver quais fazem mais sentido adicionar aqui.
 
-Todavia, se você já está acostumado com Github e preferir ver logo todos meus projetos **antes desta atualização ficar completa**, pode ir direito para a [seção de repositórios](https://github.com/becauro?tab=repositories) ou para [Seção de projetos](projetos) dessa wiki. **Porém**, como atualmente a maioria desses projetos estão nesses repositórios que começa com o termo "sd-011", recomendo ler o **aviso abaixo** antes, para que consiga localizar a branch certa em alguns projetos.
+Todavia, se você já está acostumado com Github e preferir ver logo todos meus projetos **antes desta atualização ficar completa**, pode ir direito para a [seção de repositórios](https://github.com/becauro?tab=repositories) ou para [Seção de projetos](#projetos) dessa wiki. **Porém**, como atualmente a maioria desses projetos estão nesses repositórios que começa com o termo "sd-011", recomendo ler o **aviso abaixo** antes, para que consiga localizar a branch certa em alguns projetos.
 
 ## Aviso importante sobre repositórios "sd-011"
 
@@ -24,7 +26,6 @@ Para não ficar sem portfolio, preferi ir postanto-os pra depois atualizá-los.
 Aproveite e faça logo um **Code Review**. :smiley: 
 
 ---
-
 
 ## Projetos
 
