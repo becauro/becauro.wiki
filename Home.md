@@ -12,7 +12,7 @@ Todavia, se você já está acostumado com Github e preferir ver logo todos meus
 
 **ATENÇÃO**: **Esse aviso é importante porque explica o motivo dos repositórios "sd-011", incluindo também os da (seção [projetos](#projetos)), terem mais de 100 branches e qual a branch deve ser considerada.**
 
-* A maioria desses projetos eu fiz pela [Trybe](https://github.com/tryber), que são os repositórios que começam com nome "sd-011". Outros projetos foram reestruturados mesmo que na maioria das vez com a base de códigos também desenvolvida através da Trybe.
+* A maioria desses projetos fiz através da [Trybe](https://github.com/tryber), que são aplicações reais e seus repositórios que começam com o termo "sd-011" (Significa: Software Developer da turma 11). Outros projetos foram reestruturados, embora na grande maioria das vezes a base de códigos também tenha sido desenvolvida através da Trybe.
 
 O que preciso esclarecer aqui é que, por vários projetos mesmo sendo meus terem sido forkados, vieram, também, outras branches com nomes dos demais colegas da Trybe, que também fizeram o mesmo projeto, porém de forma separada. Por isso que nos repositórios "sd-011" existe mais de 100 branches com o mesmo projeto e apenas uma delas é a minha: que são sempre as branches que começam com nome **michel-pereira**, ou com nome do meu grupo, quando tratar-se de projeto feito em equipe.
 Todavia, os [projetos acessados por meio dessa wiki](#projetos) já estão linkados com a branch certa.
