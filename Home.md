@@ -50,7 +50,7 @@ Aproveite e faça logo um **Code Review**. :smiley:
           * **Projeto:** Modesto FrontEnd de um Gerenciador de Lista de Tarefas.
           * **Tecnologias:** React, Bootstrap, CSS.
           * **Deployment:** Feito o CD (Continuous Deployment) usando GitHub vinculado ao Cloud do Heroku.
-          * **Tem BACK ?** NÃO, mas utilizei LocalStorage, puro, para persistir os dados.
+          * **Tem BACK ?** NÃO, mas utilizei LocalStorage, para simular a persistência dos dados.
 
 
  * ### sd-011
