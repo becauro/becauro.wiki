@@ -12,7 +12,7 @@ Todavia, se você já está acostumado com Github e preferir ver logo todos meus
 
 * A maioria desses projetos fiz através da [Trybe](https://github.com/tryber), por isso alguns nomes começam com o termo "sd-011" (Que Significa: Software Developer da turma 11).
 
-O que quero esclarecer aqui é que, pelo fato de vários projetos, mesmo sendo meus, terem sido forkados do repositório da Trybe --- que foi para onde os enviei --- vieram, também, outras branches com nomes dos demais colegas da Trybe, que também fizeram o mesmo projeto, porém de forma separada (Por branches com seus respectivos nomes). Por isso que nos repositórios "sd-011" existe mais de 100 branches com o mesmo projeto e apenas uma delas é a minha: que são sempre as branches que começam com nome **michel-pereira**, ou com nome do meu grupo --- quando tratar-se de projeto feito em equipe.
+O que quero esclarecer aqui é que, pelo fato de vários projetos, mesmo sendo meus, terem sido forkados do repositório da Trybe --- que foi para onde os enviei em um primeiro momento --- vieram, também, outras branches com nomes dos demais colegas da Trybe, que também fizeram o mesmo projeto, porém de forma separada (Por branches com seus respectivos nomes). Por isso que nos repositórios "sd-011" existe mais de 100 branches com o mesmo projeto e apenas uma delas é a minha: que são sempre as branches que começam com nome **michel-pereira**, ou com nome do meu grupo --- quando tratar-se de projeto feito em equipe.
 Todavia, os [projetos acessados por meio dessa wiki](#projetos) já estão linkados com a branch certa.
 
 Aproveite e faça logo um **Code Review**. :smiley: 
