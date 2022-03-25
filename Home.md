@@ -2,7 +2,7 @@
 
 Estou **atualizando** e organizando esse Wiki ainda.
 Devo adicionar mais uma dezena de projetos que tenho espalhados aqui no Github.
-Estou fazendo esse processo aos poucos, pois **tenho mais de 20 deles** e preciso ver quais fazem mais sentido adicionar aqui.
+Estou fazendo esse processo aos poucos, pois **tenho mais de 20 deles** e preciso ver quais faz mais sentido adicionar aqui.
 
 Todavia, se você já está acostumado com Github e preferir ver logo todos meus projetos **antes desta atualização ficar completa**, pode ir direito para a [seção de repositórios](https://github.com/becauro?tab=repositories) ou para [Seção de projetos](#projetos) dessa wiki.
 
