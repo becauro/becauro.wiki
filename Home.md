@@ -28,13 +28,13 @@ Aproveite e faça logo um **Code Review**. :smiley:
           * **Projeto:** API para gerenciamento de Produtos e Vendas de uma Loja de Games.
           * **Tecnologias:** Node.js, Express e MongoDB.
           * **Arquitetura:** MSC.
-          * **Tem FRONT ?** [SIM](https://github.com/becauro/games-store-front) ("Games Store (FRONTEND)").
+          * **Tem FRONT ?** [SIM](https://github.com/becauro/games-store-front), o "Games Store (FRONTEND)".
 
      * #### [Games Store (FRONTEND)](https://github.com/becauro/games-store-front)
 
           * **Projeto:** Aplicaçao Web de uma Loja de Games que consome uma API própria
           * **Tecnologias:** JavaScript, React, Redux e CSS.
-          * **Tem BACK ?** [SIM](https://github.com/becauro/games-store-back) ("Games Store (BACKEND)").
+          * **Tem BACK ?** [SIM](https://github.com/becauro/games-store-back), o "Games Store (BACKEND)".
 
     * #### [Blog API (BACKEND)](https://github.com/becauro/blog_api)
 
